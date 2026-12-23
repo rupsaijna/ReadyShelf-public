@@ -1,1 +1,265 @@
-{}
+{
+  "NO": {
+    "url": "https://www.sikkerhverdag.no/din-beredskap/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.dsb.no/sikkerhverdag/egenberedskap/",
+    "fails": 0,
+    "hash": "82f45b584dde54ae"
+  },
+  "GB": {
+    "url": "https://prepare.campaign.gov.uk/get-prepared-for-emergencies",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://beready.campaign.gov.uk/be-ready-for-emergencies/",
+    "fails": 0,
+    "hash": "7d86f51b29d3bcdd"
+  },
+  "US": {
+    "url": "https://www.ready.gov/kit",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.ready.gov/kit",
+    "fails": 0,
+    "hash": "b8d33a0ad3e01aee"
+  },
+  "SE": {
+    "url": "https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.krisinformation.se/en/get-prepared/home-preparedness/",
+    "fails": 0,
+    "hash": "30ba8873264aba0b"
+  },
+  "FI": {
+    "url": "https://72tuntia.fi/en/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://72tuntia.fi/en/",
+    "fails": 0
+  },
+  "DK": {
+    "url": "https://www.brs.dk/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.brs.dk/",
+    "fails": 0
+  },
+  "IS": {
+    "url": "https://www.almannavarnir.is/english/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.almannavarnir.is/english/",
+    "fails": 0
+  },
+  "EE": {
+    "url": "https://www.olevalmis.ee/en",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.olevalmis.ee/en",
+    "fails": 0
+  },
+  "LT": {
+    "url": "https://www.lt72.lt/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 403,
+    "finalUrl": "https://www.lt72.lt/",
+    "fails": 1
+  },
+  "PL": {
+    "url": "https://www.gov.pl/web/rcb",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 0,
+    "finalUrl": "https://www.gov.pl/web/rcb",
+    "fails": 1
+  },
+  "DE": {
+    "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/vorsorge_node.html",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/vorsorge_node.html",
+    "fails": 0
+  },
+  "NL": {
+    "url": "https://www.denkvooruit.nl/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.denkvooruit.nl/",
+    "fails": 0
+  },
+  "BE": {
+    "url": "https://crisiscenter.be/en",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://crisiscenter.be/en",
+    "fails": 0
+  },
+  "LU": {
+    "url": "https://infocrise.public.lu/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://infocrise.public.lu/fr.html",
+    "fails": 0
+  },
+  "FR": {
+    "url": "https://www.gouvernement.fr/risques",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 403,
+    "finalUrl": "https://www.info.gouv.fr/risques",
+    "fails": 1
+  },
+  "CH": {
+    "url": "https://www.alert.swiss/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.alert.swiss/",
+    "fails": 0
+  },
+  "IE": {
+    "url": "https://www.emergencyplanning.ie/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.gov.ie/en/department-of-defence/campaigns/emergency-planning/?referer=https://www.emergencyplanning.ie/",
+    "fails": 0
+  },
+  "ES": {
+    "url": "https://www.proteccioncivil.es/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.proteccioncivil.es/",
+    "fails": 0
+  },
+  "PT": {
+    "url": "https://www.prociv.gov.pt/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://prociv.gov.pt/pt/home/",
+    "fails": 0
+  },
+  "IT": {
+    "url": "https://www.protezionecivile.gov.it/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.protezionecivile.gov.it/",
+    "fails": 0
+  },
+  "UA": {
+    "url": "https://dsns.gov.ua/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 403,
+    "finalUrl": "https://dsns.gov.ua/",
+    "fails": 1
+  },
+  "TR": {
+    "url": "https://www.afad.gov.tr/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 0,
+    "finalUrl": "https://www.afad.gov.tr/",
+    "fails": 1
+  },
+  "IL": {
+    "url": "https://www.oref.org.il/eng",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 403,
+    "finalUrl": "https://www.oref.org.il/eng",
+    "fails": 1
+  },
+  "CA": {
+    "url": "https://www.getprepared.gc.ca/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared.html",
+    "fails": 0
+  },
+  "MX": {
+    "url": "https://www.gob.mx/cenapred",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.gob.mx/cenapred",
+    "fails": 0
+  },
+  "BR": {
+    "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil",
+    "fails": 0
+  },
+  "CL": {
+    "url": "https://senapred.cl/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://senapred.cl/",
+    "fails": 0
+  },
+  "AU": {
+    "url": "https://www.nema.gov.au/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.nema.gov.au/",
+    "fails": 0
+  },
+  "NZ": {
+    "url": "https://getready.govt.nz/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 403,
+    "finalUrl": "https://getready.govt.nz/",
+    "fails": 1
+  },
+  "JP": {
+    "url": "https://www.bousai.go.jp/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.bousai.go.jp/",
+    "fails": 0
+  },
+  "KR": {
+    "url": "https://www.safekorea.go.kr/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.safekorea.go.kr/",
+    "fails": 0
+  },
+  "SG": {
+    "url": "https://www.scdf.gov.sg/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.scdf.gov.sg/",
+    "fails": 0
+  },
+  "IN": {
+    "url": "https://ndma.gov.in/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 0,
+    "finalUrl": "https://ndma.gov.in/",
+    "fails": 1
+  },
+  "PK": {
+    "url": "https://www.ndma.gov.pk/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.ndma.gov.pk/",
+    "fails": 0
+  },
+  "ID": {
+    "url": "https://bnpb.go.id/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 403,
+    "finalUrl": "https://bnpb.go.id/",
+    "fails": 1
+  },
+  "PH": {
+    "url": "https://ndrrmc.gov.ph/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 403,
+    "finalUrl": "https://ndrrmc.gov.ph/",
+    "fails": 1
+  },
+  "ZA": {
+    "url": "https://www.ndmc.gov.za/",
+    "checkedAt": "2026-12-23T21:01:03.148Z",
+    "status": 200,
+    "finalUrl": "https://www.ndmc.gov.za/",
+    "fails": 0
+  }
+}

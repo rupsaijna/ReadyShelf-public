@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": "redirect:NO",
+    "type": "redirect",
+    "code": "NO",
+    "status": "open",
+    "detectedAt": "2026-12-23T21:01:03.148Z",
+    "name": "Norway",
+    "currentUrl": "https://www.sikkerhverdag.no/din-beredskap/",
+    "suggestedUrl": "https://www.dsb.no/sikkerhverdag/egenberedskap/",
+    "fingerprint": "https://www.dsb.no/sikkerhverdag/egenberedskap/",
+    "detail": "The link now redirects. Consider pointing straight at the new address."
+  },
+  {
+    "id": "redirect:GB",
+    "type": "redirect",
+    "code": "GB",
+    "status": "open",
+    "detectedAt": "2026-12-23T21:01:03.148Z",
+    "name": "United Kingdom",
+    "currentUrl": "https://prepare.campaign.gov.uk/get-prepared-for-emergencies",
+    "suggestedUrl": "https://beready.campaign.gov.uk/be-ready-for-emergencies/",
+    "fingerprint": "https://beready.campaign.gov.uk/be-ready-for-emergencies/",
+    "detail": "The link now redirects. Consider pointing straight at the new address."
+  },
+  {
+    "id": "redirect:SE",
+    "type": "redirect",
+    "code": "SE",
+    "status": "open",
+    "detectedAt": "2026-12-23T21:01:03.148Z",
+    "name": "Sweden",
+    "currentUrl": "https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/",
+    "suggestedUrl": "https://www.krisinformation.se/en/get-prepared/home-preparedness/",
+    "fingerprint": "https://www.krisinformation.se/en/get-prepared/home-preparedness/",
+    "detail": "The link now redirects. Consider pointing straight at the new address."
+  },
+  {
+    "id": "redirect:LU",
+    "type": "redirect",
+    "code": "LU",
+    "status": "open",
+    "detectedAt": "2026-12-23T21:01:03.148Z",
+    "name": "Luxembourg",
+    "currentUrl": "https://infocrise.public.lu/",
+    "suggestedUrl": "https://infocrise.public.lu/fr.html",
+    "fingerprint": "https://infocrise.public.lu/fr.html",
+    "detail": "The link now redirects. Consider pointing straight at the new address."
+  },
+  {
+    "id": "redirect:IE",
+    "type": "redirect",
+    "code": "IE",
+    "status": "open",
+    "detectedAt": "2026-12-23T21:01:03.148Z",
+    "name": "Ireland",
+    "currentUrl": "https://www.emergencyplanning.ie/",
+    "suggestedUrl": "https://www.gov.ie/en/department-of-defence/campaigns/emergency-planning/?referer=https://www.emergencyplanning.ie/",
+    "fingerprint": "https://www.gov.ie/en/department-of-defence/campaigns/emergency-planning/?referer=https://www.emergencyplanning.ie/",
+    "detail": "The link now redirects. Consider pointing straight at the new address."
+  },
+  {
+    "id": "redirect:PT",
+    "type": "redirect",
+    "code": "PT",
+    "status": "open",
+    "detectedAt": "2026-12-23T21:01:03.148Z",
+    "name": "Portugal",
+    "currentUrl": "https://www.prociv.gov.pt/",
+    "suggestedUrl": "https://prociv.gov.pt/pt/home/",
+    "fingerprint": "https://prociv.gov.pt/pt/home/",
+    "detail": "The link now redirects. Consider pointing straight at the new address."
+  },
+  {
+    "id": "redirect:CA",
+    "type": "redirect",
+    "code": "CA",
+    "status": "open",
+    "detectedAt": "2026-12-23T21:01:03.148Z",
+    "name": "Canada",
+    "currentUrl": "https://www.getprepared.gc.ca/",
+    "suggestedUrl": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared.html",
+    "fingerprint": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared.html",
+    "detail": "The link now redirects. Consider pointing straight at the new address."
+  }
+]
