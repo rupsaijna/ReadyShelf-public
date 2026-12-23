@@ -1,0 +1,1422 @@
+{
+  "schema": 1,
+  "version": 1,
+  "updatedAt": "2026-12-23",
+  "categories": [
+    {
+      "id": "water",
+      "label": "Water",
+      "icon": "water"
+    },
+    {
+      "id": "food",
+      "label": "Food",
+      "icon": "restaurant"
+    },
+    {
+      "id": "medical",
+      "label": "Medical",
+      "icon": "medkit"
+    },
+    {
+      "id": "heat",
+      "label": "Heat & light",
+      "icon": "flame"
+    },
+    {
+      "id": "power",
+      "label": "Power & information",
+      "icon": "radio"
+    },
+    {
+      "id": "hygiene",
+      "label": "Hygiene",
+      "icon": "sparkles"
+    },
+    {
+      "id": "documents",
+      "label": "Cash & documents",
+      "icon": "document-text"
+    },
+    {
+      "id": "tools",
+      "label": "Tools & shelter",
+      "icon": "construct"
+    },
+    {
+      "id": "special",
+      "label": "Babies, pets & other",
+      "icon": "paw"
+    }
+  ],
+  "countries": [
+    {
+      "code": "NO",
+      "name": "Norway",
+      "agency": "DSB – Norwegian Directorate for Civil Protection",
+      "url": "https://www.sikkerhverdag.no/din-beredskap/",
+      "verified": false
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "agency": "UK Government – Prepare",
+      "url": "https://prepare.campaign.gov.uk/get-prepared-for-emergencies",
+      "verified": false
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "agency": "FEMA – Ready.gov",
+      "url": "https://www.ready.gov/kit",
+      "verified": false
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "agency": "Krisinformation.se – Swedish Civil Defence and Resilience Agency",
+      "url": "https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/",
+      "verified": false
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "agency": "72 tuntia – national preparedness recommendation",
+      "url": "https://72tuntia.fi/en/",
+      "verified": false
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "agency": "Danish Emergency Management Agency",
+      "url": "https://www.brs.dk/",
+      "verified": false
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "agency": "Department of Civil Protection and Emergency Management",
+      "url": "https://www.almannavarnir.is/english/",
+      "verified": false
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "agency": "Estonian Rescue Board – Ole valmis",
+      "url": "https://www.olevalmis.ee/en",
+      "verified": false
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "agency": "LT72 – Ministry of the Interior",
+      "url": "https://www.lt72.lt/",
+      "verified": false
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "agency": "Government Centre for Security (RCB)",
+      "url": "https://www.gov.pl/web/rcb",
+      "verified": false
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "agency": "Federal Office of Civil Protection and Disaster Assistance (BBK)",
+      "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/vorsorge_node.html",
+      "verified": false
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "agency": "Government of the Netherlands – Denk vooruit",
+      "url": "https://www.denkvooruit.nl/",
+      "verified": false
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "agency": "National Crisis Center",
+      "url": "https://crisiscenter.be/en",
+      "verified": false
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "agency": "Government of Luxembourg – Infocrise",
+      "url": "https://infocrise.public.lu/",
+      "verified": false
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "agency": "Government of France – Risques",
+      "url": "https://www.gouvernement.fr/risques",
+      "verified": false
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "agency": "Federal Office for Civil Protection – Alertswiss",
+      "url": "https://www.alert.swiss/",
+      "verified": false
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "agency": "Office of Emergency Planning",
+      "url": "https://www.emergencyplanning.ie/",
+      "verified": false
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "agency": "Dirección General de Protección Civil y Emergencias",
+      "url": "https://www.proteccioncivil.es/",
+      "verified": false
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "agency": "Autoridade Nacional de Emergência e Proteção Civil",
+      "url": "https://www.prociv.gov.pt/",
+      "verified": false
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "agency": "Dipartimento della Protezione Civile",
+      "url": "https://www.protezionecivile.gov.it/",
+      "verified": false
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "agency": "State Emergency Service of Ukraine",
+      "url": "https://dsns.gov.ua/",
+      "verified": false
+    },
+    {
+      "code": "TR",
+      "name": "Türkiye",
+      "agency": "Disaster and Emergency Management Authority (AFAD)",
+      "url": "https://www.afad.gov.tr/",
+      "verified": false
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "agency": "Home Front Command",
+      "url": "https://www.oref.org.il/eng",
+      "verified": false
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "agency": "Public Safety Canada – Get Prepared",
+      "url": "https://www.getprepared.gc.ca/",
+      "verified": false
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "agency": "Centro Nacional de Prevención de Desastres (CENAPRED)",
+      "url": "https://www.gob.mx/cenapred",
+      "verified": false
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "agency": "Secretaria Nacional de Proteção e Defesa Civil",
+      "url": "https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil",
+      "verified": false
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "agency": "Servicio Nacional de Prevención y Respuesta ante Desastres (SENAPRED)",
+      "url": "https://senapred.cl/",
+      "verified": false
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "agency": "National Emergency Management Agency",
+      "url": "https://www.nema.gov.au/",
+      "verified": false
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "agency": "National Emergency Management Agency – Get Ready",
+      "url": "https://getready.govt.nz/",
+      "verified": false
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "agency": "Cabinet Office – Disaster Management",
+      "url": "https://www.bousai.go.jp/",
+      "verified": false
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "agency": "Ministry of the Interior and Safety – Safekorea",
+      "url": "https://www.safekorea.go.kr/",
+      "verified": false
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "agency": "Singapore Civil Defence Force",
+      "url": "https://www.scdf.gov.sg/",
+      "verified": false
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "agency": "National Disaster Management Authority",
+      "url": "https://ndma.gov.in/",
+      "verified": false
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "agency": "National Disaster Management Authority",
+      "url": "https://www.ndma.gov.pk/",
+      "verified": false
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "agency": "Badan Nasional Penanggulangan Bencana (BNPB)",
+      "url": "https://bnpb.go.id/",
+      "verified": false
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "agency": "National Disaster Risk Reduction and Management Council",
+      "url": "https://ndrrmc.gov.ph/",
+      "verified": false
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "agency": "National Disaster Management Centre",
+      "url": "https://www.ndmc.gov.za/",
+      "verified": false
+    }
+  ],
+  "checklists": {
+    "NO": {
+      "sourceName": "DSB – Råd om egenberedskap",
+      "sourceUrl": "https://www.sikkerhverdag.no/din-beredskap/",
+      "days": 7,
+      "version": 1,
+      "updatedAt": "2026-12-23",
+      "summary": "DSB advises every household to be able to manage on its own for one week.",
+      "items": [
+        {
+          "id": "water",
+          "category": "water",
+          "name": "Drinking water",
+          "qty": 20,
+          "unit": "L",
+          "basis": "per_person",
+          "tracksExpiry": true,
+          "note": "About 20 litres per person for the week (at least 3 litres a day for drinking and cooking). Clean cans or bottles.",
+          "keywords": [
+            "water",
+            "vann",
+            "en:waters",
+            "mineral water"
+          ]
+        },
+        {
+          "id": "crispbread",
+          "category": "food",
+          "name": "Crispbread",
+          "qty": 2,
+          "unit": "packs",
+          "basis": "per_person",
+          "tracksExpiry": true,
+          "keywords": [
+            "crispbread",
+            "knekkebrød",
+            "knäckebröd",
+            "en:crispbreads"
+          ]
+        },
+        {
+          "id": "oatmeal",
+          "category": "food",
+          "name": "Oatmeal",
+          "qty": 1,
+          "unit": "packs",
+          "basis": "per_person",
+          "tracksExpiry": true,
+          "keywords": [
+            "oat",
+            "havregryn",
+            "porridge",
+            "en:rolled-oats"
+          ]
+        },
+        {
+          "id": "dinners",
+          "category": "food",
+          "name": "Tinned dinners or bags of dry food",
+          "qty": 3,
+          "unit": "tins/bags",
+          "basis": "per_person",
+          "tracksExpiry": true,
+          "note": "Food that keeps at room temperature and can be eaten without cooking if needed.",
+          "keywords": [
+            "canned",
+            "tinned",
+            "hermetikk",
+            "stew",
+            "soup",
+            "en:canned-foods",
+            "en:meals",
+            "freeze-dried"
+          ]
+        },
+        {
+          "id": "spreads",
+          "category": "food",
+          "name": "Long-life sandwich spreads",
+          "qty": 3,
+          "unit": "tins",
+          "basis": "per_person",
+          "tracksExpiry": true,
+          "note": "For example tinned mackerel, liver paste, tube cheese, jam.",
+          "keywords": [
+            "mackerel",
+            "makrell",
+            "spread",
+            "pålegg",
+            "jam",
+            "peanut butter",
+            "paste",
+            "en:spreads",
+            "en:canned-fishes"
+          ]
+        },
+        {
+          "id": "snacks",
+          "category": "food",
+          "name": "Dried fruit, nuts, biscuits and chocolate",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "DSB says \"a few bags\" – no fixed amount.",
+          "keywords": [
+            "nuts",
+            "dried fruit",
+            "biscuit",
+            "chocolate",
+            "sjokolade",
+            "kjeks",
+            "en:snacks",
+            "en:nuts",
+            "en:chocolates"
+          ]
+        },
+        {
+          "id": "medicines",
+          "category": "medical",
+          "name": "Medicines you depend on",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Keep extra of any medicine a household member needs.",
+          "keywords": [
+            "medicine",
+            "medisin",
+            "tablet",
+            "paracetamol",
+            "ibuprofen"
+          ]
+        },
+        {
+          "id": "firstaid",
+          "category": "medical",
+          "name": "First aid kit",
+          "qty": 1,
+          "unit": "kit",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "first aid",
+            "førstehjelp",
+            "bandage",
+            "plaster"
+          ]
+        },
+        {
+          "id": "iodine",
+          "category": "medical",
+          "name": "Iodine tablets",
+          "qty": 1,
+          "unit": "pack",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "For children, pregnant or breastfeeding women and adults under 40, for use in a nuclear incident when authorities say so.",
+          "keywords": [
+            "iodine",
+            "jod",
+            "jodix"
+          ]
+        },
+        {
+          "id": "stove",
+          "category": "heat",
+          "name": "Grill, camping stove or storm kitchen with fuel",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Only use fuel-burning cookers where it is safe to do so.",
+          "keywords": [
+            "stove",
+            "gas",
+            "fuel"
+          ]
+        },
+        {
+          "id": "altheat",
+          "category": "heat",
+          "name": "Heating that works without electricity",
+          "qty": 1,
+          "unit": "source",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Firewood, or a gas or paraffin heater made for indoor use.",
+          "keywords": [
+            "firewood",
+            "paraffin",
+            "heater"
+          ]
+        },
+        {
+          "id": "warm",
+          "category": "heat",
+          "name": "Warm clothes, blankets and sleeping bags",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_person",
+          "tracksExpiry": false
+        },
+        {
+          "id": "matches",
+          "category": "heat",
+          "name": "Matches and candles",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "matches",
+            "candle",
+            "lighter",
+            "stearinlys",
+            "fyrstikker"
+          ]
+        },
+        {
+          "id": "torch",
+          "category": "heat",
+          "name": "Torch or headlamp (battery, crank or solar)",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "torch",
+            "flashlight",
+            "headlamp",
+            "lommelykt"
+          ]
+        },
+        {
+          "id": "radio",
+          "category": "power",
+          "name": "Battery-powered DAB radio",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "radio"
+          ]
+        },
+        {
+          "id": "batteries",
+          "category": "power",
+          "name": "Batteries and a charged power bank",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "battery",
+            "batteries",
+            "batteri",
+            "power bank"
+          ]
+        },
+        {
+          "id": "hygiene",
+          "category": "hygiene",
+          "name": "Wet wipes and hand disinfectant",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "wipes",
+            "sanitiser",
+            "sanitizer",
+            "disinfect",
+            "våtservietter"
+          ]
+        },
+        {
+          "id": "paper",
+          "category": "hygiene",
+          "name": "Toilet paper and kitchen roll",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "toilet paper",
+            "kitchen roll",
+            "tørkerull",
+            "toalettpapir"
+          ]
+        },
+        {
+          "id": "cash",
+          "category": "documents",
+          "name": "Some cash and more than one payment card",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "numbers",
+          "category": "documents",
+          "name": "Important phone numbers on paper",
+          "qty": 1,
+          "unit": "list",
+          "basis": "per_household",
+          "tracksExpiry": false
+        }
+      ]
+    },
+    "GB": {
+      "sourceName": "GOV.UK Prepare – Get prepared for emergencies",
+      "sourceUrl": "https://prepare.campaign.gov.uk/get-prepared-for-emergencies",
+      "days": 3,
+      "version": 1,
+      "updatedAt": "2026-12-23",
+      "summary": "The UK Government suggests keeping a few days of supplies at home; this list plans for three days.",
+      "items": [
+        {
+          "id": "water",
+          "category": "water",
+          "name": "Bottled water",
+          "qty": 3,
+          "unit": "L",
+          "basis": "per_person_per_day",
+          "tracksExpiry": true,
+          "note": "Minimum 2.5–3 litres of drinking water per person per day. 10 litres per person per day is more comfortable, covering basic cooking and hygiene.",
+          "keywords": [
+            "water",
+            "en:waters",
+            "mineral water"
+          ]
+        },
+        {
+          "id": "food",
+          "category": "food",
+          "name": "Non-perishable food that needs no cooking",
+          "qty": 1,
+          "unit": "days' food",
+          "basis": "per_person_per_day",
+          "tracksExpiry": true,
+          "note": "Tinned meat, fruit or vegetables, for example. Count how many person-days each batch covers.",
+          "keywords": [
+            "tinned",
+            "canned",
+            "beans",
+            "soup",
+            "en:canned-foods",
+            "en:meals",
+            "en:snacks"
+          ]
+        },
+        {
+          "id": "tinopener",
+          "category": "food",
+          "name": "Tin opener",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "tin opener",
+            "can opener"
+          ]
+        },
+        {
+          "id": "firstaid",
+          "category": "medical",
+          "name": "First aid kit",
+          "qty": 1,
+          "unit": "kit",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Waterproof plasters, bandages, a thermometer, antiseptic, eyewash solution, sterile dressings, gloves, medical tape and tweezers.",
+          "keywords": [
+            "first aid",
+            "plaster",
+            "bandage",
+            "antiseptic"
+          ]
+        },
+        {
+          "id": "medicines",
+          "category": "medical",
+          "name": "Medicines your household needs",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Keep prescription and everyday medicines in date.",
+          "keywords": [
+            "medicine",
+            "paracetamol",
+            "ibuprofen",
+            "tablet"
+          ]
+        },
+        {
+          "id": "torch",
+          "category": "heat",
+          "name": "Battery or wind-up torch",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Safer than candles.",
+          "keywords": [
+            "torch",
+            "flashlight"
+          ]
+        },
+        {
+          "id": "radio",
+          "category": "power",
+          "name": "Battery or wind-up radio",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "A car radio also works.",
+          "keywords": [
+            "radio"
+          ]
+        },
+        {
+          "id": "powerbank",
+          "category": "power",
+          "name": "Portable power bank for your phone",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "power bank"
+          ]
+        },
+        {
+          "id": "batteries",
+          "category": "power",
+          "name": "Spare batteries",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "For the torch and radio.",
+          "keywords": [
+            "battery",
+            "batteries"
+          ]
+        },
+        {
+          "id": "hygiene",
+          "category": "hygiene",
+          "name": "Hand sanitiser and wet wipes",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "For when the water is off.",
+          "keywords": [
+            "sanitiser",
+            "sanitizer",
+            "wipes"
+          ]
+        },
+        {
+          "id": "baby",
+          "category": "special",
+          "name": "Baby supplies (nappies, formula)",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Only if you have a baby.",
+          "keywords": [
+            "nappy",
+            "nappies",
+            "formula",
+            "baby"
+          ]
+        },
+        {
+          "id": "pet",
+          "category": "special",
+          "name": "Pet food",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Only if you have pets.",
+          "keywords": [
+            "pet food",
+            "dog food",
+            "cat food",
+            "en:pet-food"
+          ]
+        }
+      ]
+    },
+    "US": {
+      "sourceName": "Ready.gov – Build a Kit",
+      "sourceUrl": "https://www.ready.gov/kit",
+      "days": 3,
+      "version": 1,
+      "updatedAt": "2026-12-23",
+      "summary": "Ready.gov advises a kit that lasts several days; this list plans for three days as a minimum.",
+      "items": [
+        {
+          "id": "water",
+          "category": "water",
+          "name": "Water",
+          "qty": 1,
+          "unit": "gal",
+          "basis": "per_person_per_day",
+          "tracksExpiry": true,
+          "note": "One gallon per person per day for several days, for drinking and sanitation.",
+          "keywords": [
+            "water",
+            "en:waters"
+          ]
+        },
+        {
+          "id": "food",
+          "category": "food",
+          "name": "Non-perishable food",
+          "qty": 1,
+          "unit": "days' food",
+          "basis": "per_person_per_day",
+          "tracksExpiry": true,
+          "note": "At least a several-day supply. Count how many person-days each batch covers.",
+          "keywords": [
+            "canned",
+            "beans",
+            "soup",
+            "granola",
+            "en:canned-foods",
+            "en:meals",
+            "en:snacks"
+          ]
+        },
+        {
+          "id": "canopener",
+          "category": "food",
+          "name": "Manual can opener",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "can opener"
+          ]
+        },
+        {
+          "id": "firstaid",
+          "category": "medical",
+          "name": "First aid kit",
+          "qty": 1,
+          "unit": "kit",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "first aid",
+            "bandage",
+            "band-aid"
+          ]
+        },
+        {
+          "id": "rx",
+          "category": "medical",
+          "name": "Prescription medications",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "prescription"
+          ]
+        },
+        {
+          "id": "otc",
+          "category": "medical",
+          "name": "Non-prescription medications",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Pain relievers, anti-diarrhea medication, antacids or laxatives.",
+          "keywords": [
+            "ibuprofen",
+            "acetaminophen",
+            "aspirin",
+            "antacid",
+            "tylenol",
+            "advil"
+          ]
+        },
+        {
+          "id": "masks",
+          "category": "medical",
+          "name": "Dust masks",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_person",
+          "tracksExpiry": false,
+          "note": "To help filter contaminated air.",
+          "keywords": [
+            "mask",
+            "n95"
+          ]
+        },
+        {
+          "id": "flashlight",
+          "category": "heat",
+          "name": "Flashlight",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "flashlight"
+          ]
+        },
+        {
+          "id": "blankets",
+          "category": "heat",
+          "name": "Sleeping bag or warm blanket",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_person",
+          "tracksExpiry": false
+        },
+        {
+          "id": "clothes",
+          "category": "heat",
+          "name": "Complete change of clothing and sturdy shoes",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_person",
+          "tracksExpiry": false
+        },
+        {
+          "id": "matches",
+          "category": "heat",
+          "name": "Matches in a waterproof container",
+          "qty": 1,
+          "unit": "box",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "matches"
+          ]
+        },
+        {
+          "id": "radio",
+          "category": "power",
+          "name": "Battery-powered or hand-crank radio and NOAA Weather Radio",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "radio"
+          ]
+        },
+        {
+          "id": "batteries",
+          "category": "power",
+          "name": "Extra batteries",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "battery",
+            "batteries"
+          ]
+        },
+        {
+          "id": "phone",
+          "category": "power",
+          "name": "Cell phone chargers and a backup battery",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "charger",
+            "power bank"
+          ]
+        },
+        {
+          "id": "sanitation",
+          "category": "hygiene",
+          "name": "Moist towelettes, garbage bags and plastic ties",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "For personal sanitation.",
+          "keywords": [
+            "towelette",
+            "wipes",
+            "garbage bag",
+            "trash bag"
+          ]
+        },
+        {
+          "id": "personal",
+          "category": "hygiene",
+          "name": "Feminine supplies and personal hygiene items",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "tampon",
+            "pads",
+            "soap",
+            "toothpaste"
+          ]
+        },
+        {
+          "id": "cash",
+          "category": "documents",
+          "name": "Cash or traveler's checks",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "docs",
+          "category": "documents",
+          "name": "Copies of important family documents",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Insurance policies, identification and bank records, saved electronically or in a waterproof container."
+        },
+        {
+          "id": "maps",
+          "category": "documents",
+          "name": "Local maps",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "whistle",
+          "category": "tools",
+          "name": "Whistle",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "To signal for help."
+        },
+        {
+          "id": "shelter",
+          "category": "tools",
+          "name": "Plastic sheeting, scissors and duct tape",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "To shelter in place.",
+          "keywords": [
+            "duct tape",
+            "plastic sheeting"
+          ]
+        },
+        {
+          "id": "wrench",
+          "category": "tools",
+          "name": "Wrench or pliers",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "To turn off utilities."
+        },
+        {
+          "id": "extinguisher",
+          "category": "tools",
+          "name": "Fire extinguisher",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "extinguisher"
+          ]
+        },
+        {
+          "id": "baby",
+          "category": "special",
+          "name": "Infant formula, bottles, diapers and wipes",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Only if you have an infant.",
+          "keywords": [
+            "formula",
+            "diaper",
+            "baby"
+          ]
+        },
+        {
+          "id": "pet",
+          "category": "special",
+          "name": "Pet food and extra water for your pet",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Only if you have pets.",
+          "keywords": [
+            "pet food",
+            "dog food",
+            "cat food",
+            "en:pet-food"
+          ]
+        }
+      ]
+    },
+    "SE": {
+      "sourceName": "Krisinformation.se – Home preparedness",
+      "sourceUrl": "https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/",
+      "days": 7,
+      "version": 1,
+      "updatedAt": "2026-12-23",
+      "summary": "Swedish authorities advise being able to manage without help from society for at least one week.",
+      "items": [
+        {
+          "id": "water",
+          "category": "water",
+          "name": "Drinking water",
+          "qty": 3,
+          "unit": "L",
+          "basis": "per_person_per_day",
+          "tracksExpiry": true,
+          "note": "At least 3–5 litres per person per day. Store in clean bottles or cans with lids.",
+          "keywords": [
+            "water",
+            "vatten",
+            "en:waters"
+          ]
+        },
+        {
+          "id": "cans",
+          "category": "water",
+          "name": "Water cans or buckets with lids",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "For collecting water from a distribution point.",
+          "keywords": [
+            "dunk",
+            "jerry can"
+          ]
+        },
+        {
+          "id": "food",
+          "category": "food",
+          "name": "Food that keeps at room temperature and is quick to prepare",
+          "qty": 1,
+          "unit": "days' food",
+          "basis": "per_person_per_day",
+          "tracksExpiry": true,
+          "note": "For example crispbread, tinned beans, fish or meat, pasta, rice, oats, nuts, dried fruit, long-life milk. Count how many person-days each batch covers.",
+          "keywords": [
+            "crispbread",
+            "knäckebröd",
+            "konserv",
+            "canned",
+            "pasta",
+            "rice",
+            "oat",
+            "nuts",
+            "en:canned-foods",
+            "en:meals",
+            "en:snacks",
+            "en:pastas",
+            "en:crispbreads"
+          ]
+        },
+        {
+          "id": "stove",
+          "category": "food",
+          "name": "Camping stove and fuel",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Only use fuel-burning stoves where it is safe.",
+          "keywords": [
+            "stove",
+            "fuel",
+            "gas"
+          ]
+        },
+        {
+          "id": "pharmacy",
+          "category": "medical",
+          "name": "Home pharmacy and prescribed medicines",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Keep extra of medicines you depend on.",
+          "keywords": [
+            "medicine",
+            "paracetamol",
+            "ibuprofen",
+            "alvedon",
+            "ipren"
+          ]
+        },
+        {
+          "id": "firstaid",
+          "category": "medical",
+          "name": "First aid kit",
+          "qty": 1,
+          "unit": "kit",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "first aid",
+            "plåster",
+            "bandage"
+          ]
+        },
+        {
+          "id": "warm",
+          "category": "heat",
+          "name": "Warm clothes, blankets, sleeping mat and sleeping bag",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_person",
+          "tracksExpiry": false
+        },
+        {
+          "id": "candles",
+          "category": "heat",
+          "name": "Candles or tea lights, matches or a lighter",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "candle",
+            "tea light",
+            "matches",
+            "tändstickor",
+            "värmeljus"
+          ]
+        },
+        {
+          "id": "altheat",
+          "category": "heat",
+          "name": "Alternative heat source",
+          "qty": 1,
+          "unit": "source",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "For example a paraffin or LPG heater made for indoor use.",
+          "keywords": [
+            "heater",
+            "paraffin"
+          ]
+        },
+        {
+          "id": "torch",
+          "category": "heat",
+          "name": "Torch or headlamp",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "torch",
+            "flashlight",
+            "ficklampa",
+            "pannlampa"
+          ]
+        },
+        {
+          "id": "radio",
+          "category": "power",
+          "name": "Radio powered by batteries, solar cells or a crank",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Sveriges Radio P4 is the emergency channel.",
+          "keywords": [
+            "radio"
+          ]
+        },
+        {
+          "id": "batteries",
+          "category": "power",
+          "name": "Spare batteries and a charged power bank",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "battery",
+            "batteries",
+            "batteri",
+            "power bank"
+          ]
+        },
+        {
+          "id": "carcharger",
+          "category": "power",
+          "name": "Car charger for your phone",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "hygiene",
+          "category": "hygiene",
+          "name": "Wet wipes and hand sanitiser",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "wipes",
+            "våtservetter",
+            "handsprit",
+            "sanitiser",
+            "sanitizer"
+          ]
+        },
+        {
+          "id": "toilet",
+          "category": "hygiene",
+          "name": "Toilet paper and sturdy plastic bags",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Bags can line the toilet if the water is off.",
+          "keywords": [
+            "toilet paper",
+            "toalettpapper"
+          ]
+        },
+        {
+          "id": "personal",
+          "category": "hygiene",
+          "name": "Nappies and menstrual products",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "If your household needs them.",
+          "keywords": [
+            "nappy",
+            "blöjor",
+            "tampon",
+            "pads"
+          ]
+        },
+        {
+          "id": "cash",
+          "category": "documents",
+          "name": "Cash in small denominations",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "numbers",
+          "category": "documents",
+          "name": "Important phone numbers on paper",
+          "qty": 1,
+          "unit": "list",
+          "basis": "per_household",
+          "tracksExpiry": false
+        }
+      ]
+    }
+  },
+  "changelog": [
+    {
+      "version": 1,
+      "date": "2026-12-23",
+      "codes": [
+        "NO",
+        "GB",
+        "US",
+        "SE"
+      ],
+      "message": "First release: checklists for Norway, the United Kingdom, the United States and Sweden."
+    }
+  ]
+}
