@@ -65,7 +65,10 @@ const clear = (type, code) => {
   suggestions = suggestions.filter((s) => !(s.id === `${type}:${code}` && s.status === 'open'));
 };
 
-const targets = data.countries.map((c) => ({ code: c.code, name: c.name, url: c.url, key: c.code, watchContent: false }));
+// A link the admin confirmed by hand (with a screenshot) is not flagged as unreachable for 90 days.
+const MANUAL_DAYS = 90;
+const checkedByHand = (c) => !!c.manualCheck && Date.now() - Date.parse(c.manualCheck) < MANUAL_DAYS * 86400000;
+const targets = data.countries.map((c) => ({ code: c.code, name: c.name, url: c.url, key: c.code, watchContent: false, manual: checkedByHand(c) }));
 for (const [code, list] of Object.entries(data.checklists)) {
   const existing = targets.find((t) => t.code === code && normalize(t.url) === normalize(list.sourceUrl));
   if (existing) existing.watchContent = true;
@@ -94,7 +97,8 @@ for (const t of targets) {
   } else {
     entry.fails = (prev.url === t.url ? prev.fails ?? 0 : 0) + 1;
     // One failure can be a blip; two checks in a row is worth a look.
-    if (entry.fails >= 2) {
+    if (t.manual) clear('unreachable', t.key);
+    else if (entry.fails >= 2) {
       const why = r.status ? `HTTP ${r.status}` : r.error;
       suggest('unreachable', t.key, { name: t.name, currentUrl: t.url, fingerprint: String(why), detail: `The link failed ${entry.fails} checks in a row (${why}). Some sites block automated checks, so open it yourself before changing anything.` });
     }
