@@ -15,7 +15,7 @@
     "id": "redirect:GB",
     "type": "redirect",
     "code": "GB",
-    "status": "open",
+    "status": "accepted",
     "detectedAt": "2026-12-23T21:01:03.148Z",
     "name": "United Kingdom",
     "currentUrl": "https://prepare.campaign.gov.uk/get-prepared-for-emergencies",

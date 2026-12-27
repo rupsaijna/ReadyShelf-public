@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 1,
-  "updatedAt": "2026-12-23",
+  "version": 2,
+  "updatedAt": "2026-12-27",
   "categories": [
     {
       "id": "water",
@@ -60,9 +60,10 @@
     {
       "code": "GB",
       "name": "United Kingdom",
-      "agency": "UK Government – Prepare",
-      "url": "https://prepare.campaign.gov.uk/get-prepared-for-emergencies",
-      "verified": false
+      "agency": "UK Government – Be Ready",
+      "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/",
+      "verified": true,
+      "manualCheck": "2026-12-27"
     },
     {
       "code": "US",
@@ -623,12 +624,12 @@
       ]
     },
     "GB": {
-      "sourceName": "GOV.UK Prepare – Get prepared for emergencies",
-      "sourceUrl": "https://prepare.campaign.gov.uk/get-prepared-for-emergencies",
+      "sourceName": "GOV.UK Be Ready – Be Ready Checklist",
+      "sourceUrl": "https://beready.campaign.gov.uk/be-ready-for-emergencies/",
       "days": 3,
-      "version": 1,
-      "updatedAt": "2026-12-23",
-      "summary": "The UK Government suggests keeping a few days of supplies at home; this list plans for three days.",
+      "version": 2,
+      "updatedAt": "2026-12-27",
+      "summary": "The UK Government advises being ready for 3 days, which helps you manage while support reaches those most in need.",
       "items": [
         {
           "id": "water",
@@ -638,7 +639,7 @@
           "unit": "L",
           "basis": "per_person_per_day",
           "tracksExpiry": true,
-          "note": "Minimum 2.5–3 litres of drinking water per person per day. 10 litres per person per day is more comfortable, covering basic cooking and hygiene.",
+          "note": "3 litres per person per day for drinking. More would be needed for other tasks such as cooking and washing.",
           "keywords": [
             "water",
             "en:waters",
@@ -648,44 +649,144 @@
         {
           "id": "food",
           "category": "food",
-          "name": "Non-perishable food that needs no cooking",
+          "name": "Non-perishable food",
           "qty": 1,
           "unit": "days' food",
           "basis": "per_person_per_day",
           "tracksExpiry": true,
-          "note": "Tinned meat, fruit or vegetables, for example. Count how many person-days each batch covers.",
+          "note": "Food with a long shelf life that doesn't need refrigeration or cooking, e.g. tinned meat, fish or vegetables, dried fruit and nuts. It's best to buy food you'd usually eat. Count how many person-days each batch covers.",
           "keywords": [
             "tinned",
             "canned",
             "beans",
             "soup",
+            "fish",
+            "dried fruit",
+            "nuts",
             "en:canned-foods",
             "en:meals",
-            "en:snacks"
+            "en:snacks",
+            "en:dried-fruits",
+            "en:nuts"
           ]
         },
         {
-          "id": "tinopener",
-          "category": "food",
-          "name": "Tin opener",
+          "id": "hygiene",
+          "category": "hygiene",
+          "name": "Hand sanitiser, wet wipes, hygiene and bathroom products",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "sanitiser",
+            "sanitizer",
+            "wipes",
+            "toilet paper",
+            "soap",
+            "toothpaste"
+          ]
+        },
+        {
+          "id": "torch",
+          "category": "heat",
+          "name": "Torch",
           "qty": 1,
           "unit": "pcs",
           "basis": "per_household",
           "tracksExpiry": false,
           "keywords": [
-            "tin opener",
-            "can opener"
+            "torch",
+            "flashlight"
           ]
+        },
+        {
+          "id": "batteries",
+          "category": "heat",
+          "name": "Spare batteries for the torch",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "battery",
+            "batteries"
+          ]
+        },
+        {
+          "id": "blankets",
+          "category": "heat",
+          "name": "Blankets, sleeping bags and warm clothing",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "blanket",
+            "sleeping bag"
+          ]
+        },
+        {
+          "id": "radio",
+          "category": "power",
+          "name": "FM radio (battery or wind-up)",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "radio"
+          ]
+        },
+        {
+          "id": "powerbank",
+          "category": "power",
+          "name": "Charged power bank",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Keep it charged.",
+          "keywords": [
+            "power bank"
+          ]
+        },
+        {
+          "id": "cash",
+          "category": "documents",
+          "name": "Cash (mix of coins and notes) and cards",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "documents",
+          "category": "documents",
+          "name": "Copies of IDs and documents",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "contacts",
+          "category": "documents",
+          "name": "Important phone numbers and information",
+          "qty": 1,
+          "unit": "list",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "For example regular medication and doses."
         },
         {
           "id": "firstaid",
           "category": "medical",
-          "name": "First aid kit",
+          "name": "First aid kit or first aid items",
           "qty": 1,
           "unit": "kit",
           "basis": "per_household",
           "tracksExpiry": true,
-          "note": "Waterproof plasters, bandages, a thermometer, antiseptic, eyewash solution, sterile dressings, gloves, medical tape and tweezers.",
           "keywords": [
             "first aid",
             "plaster",
@@ -696,107 +797,52 @@
         {
           "id": "medicines",
           "category": "medical",
-          "name": "Medicines your household needs",
+          "name": "Essential medication and medical supplies",
           "qty": 1,
           "unit": "supply",
           "basis": "per_household",
           "tracksExpiry": true,
-          "note": "Keep prescription and everyday medicines in date.",
           "keywords": [
             "medicine",
+            "medication",
             "paracetamol",
             "ibuprofen",
             "tablet"
           ]
         },
         {
-          "id": "torch",
-          "category": "heat",
-          "name": "Battery or wind-up torch",
-          "qty": 1,
-          "unit": "pcs",
-          "basis": "per_household",
-          "tracksExpiry": false,
-          "note": "Safer than candles.",
-          "keywords": [
-            "torch",
-            "flashlight"
-          ]
-        },
-        {
-          "id": "radio",
-          "category": "power",
-          "name": "Battery or wind-up radio",
-          "qty": 1,
-          "unit": "pcs",
-          "basis": "per_household",
-          "tracksExpiry": false,
-          "note": "A car radio also works.",
-          "keywords": [
-            "radio"
-          ]
-        },
-        {
-          "id": "powerbank",
-          "category": "power",
-          "name": "Portable power bank for your phone",
-          "qty": 1,
-          "unit": "pcs",
-          "basis": "per_household",
-          "tracksExpiry": false,
-          "keywords": [
-            "power bank"
-          ]
-        },
-        {
-          "id": "batteries",
-          "category": "power",
-          "name": "Spare batteries",
-          "qty": 1,
-          "unit": "supply",
-          "basis": "per_household",
-          "tracksExpiry": true,
-          "note": "For the torch and radio.",
-          "keywords": [
-            "battery",
-            "batteries"
-          ]
-        },
-        {
-          "id": "hygiene",
-          "category": "hygiene",
-          "name": "Hand sanitiser and wet wipes",
-          "qty": 1,
-          "unit": "supply",
-          "basis": "per_household",
-          "tracksExpiry": true,
-          "note": "For when the water is off.",
-          "keywords": [
-            "sanitiser",
-            "sanitizer",
-            "wipes"
-          ]
-        },
-        {
           "id": "baby",
           "category": "special",
-          "name": "Baby supplies (nappies, formula)",
+          "name": "Baby formula",
           "qty": 1,
           "unit": "supply",
           "basis": "per_household",
           "tracksExpiry": true,
+          "note": "Only if you have a baby. Ready-made or 'ready-to-feed' formula is best, as you may not be able to boil water to make up powdered formula safely.",
+          "keywords": [
+            "formula",
+            "baby milk"
+          ]
+        },
+        {
+          "id": "nappies",
+          "category": "special",
+          "name": "Nappies and wipes",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
           "note": "Only if you have a baby.",
           "keywords": [
             "nappy",
             "nappies",
-            "formula",
-            "baby"
+            "baby wipes"
           ]
         },
         {
           "id": "pet",
           "category": "special",
-          "name": "Pet food",
+          "name": "Pet food and bottled water",
           "qty": 1,
           "unit": "supply",
           "basis": "per_household",
@@ -1417,6 +1463,14 @@
         "SE"
       ],
       "message": "First release: checklists for Norway, the United Kingdom, the United States and Sweden."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-27",
+      "codes": [
+        "GB"
+      ],
+      "message": "United Kingdom: list updated to the Government's new Be Ready checklist. Added blankets and warm clothing, cash, document copies and important phone numbers; the tin opener is no longer on the official list."
     }
   ]
 }
