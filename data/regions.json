@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -1621,6 +1621,339 @@
           ]
         }
       ]
+    },
+    "CH": {
+      "sourceName": "Alertswiss – Emergency plan (Federal Office for Civil Protection)",
+      "sourceUrl": "https://www.alert.swiss/",
+      "days": 7,
+      "version": 1,
+      "updatedAt": "2026-12-27",
+      "summary": "The Federal Office for Civil Protection advises keeping enough supplies at home to manage for several days without external help: water for 3–4 days and food for about one week.",
+      "items": [
+        {
+          "id": "water",
+          "category": "water",
+          "name": "Water",
+          "qty": 9,
+          "unit": "L",
+          "basis": "per_person",
+          "tracksExpiry": true,
+          "note": "At least 9 litres of water per person (3–4 days).",
+          "keywords": [
+            "water",
+            "wasser",
+            "eau",
+            "acqua",
+            "en:waters",
+            "mineral water"
+          ]
+        },
+        {
+          "id": "beverages",
+          "category": "water",
+          "name": "Other beverages",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "juice",
+            "en:beverages"
+          ]
+        },
+        {
+          "id": "food",
+          "category": "food",
+          "name": "Foodstuffs for about one week",
+          "qty": 1,
+          "unit": "days' food",
+          "basis": "per_person_per_day",
+          "tracksExpiry": true,
+          "note": "Rice and/or pasta; oil or fats; canned food (e.g. vegetables, fruit, mushrooms); flour, dry yeast; dry sausages, dried meat; ready-made meals, e.g. rösti; instant soups; hard cheese, processed cheese; broth, pepper, salt; coffee, cocoa, tea; müesli, dried fruit, nuts; legumes; rusks or crispbread; chocolate; UHT milk, condensed milk; sugar, honey. Include products you can eat without cooking, and use and replace them regularly. Count how many person-days each batch covers.",
+          "keywords": [
+            "rice",
+            "pasta",
+            "oil",
+            "canned",
+            "tinned",
+            "flour",
+            "yeast",
+            "sausage",
+            "rösti",
+            "soup",
+            "cheese",
+            "broth",
+            "coffee",
+            "cocoa",
+            "tea",
+            "müesli",
+            "muesli",
+            "dried fruit",
+            "nuts",
+            "lentils",
+            "beans",
+            "rusk",
+            "zwieback",
+            "crispbread",
+            "chocolate",
+            "uht",
+            "condensed milk",
+            "sugar",
+            "honey",
+            "en:canned-foods",
+            "en:meals",
+            "en:pastas",
+            "en:rices",
+            "en:snacks",
+            "en:nuts",
+            "en:chocolates",
+            "en:crispbreads",
+            "en:legumes"
+          ]
+        },
+        {
+          "id": "dietary",
+          "category": "special",
+          "name": "Special dietary products",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "In case of food intolerance."
+        },
+        {
+          "id": "pet",
+          "category": "special",
+          "name": "Pet food",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Only if you have pets.",
+          "keywords": [
+            "pet food",
+            "dog food",
+            "cat food",
+            "en:pet-food"
+          ]
+        },
+        {
+          "id": "radio",
+          "category": "power",
+          "name": "Battery-run radio that receives DAB+ and VHF",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "All DAB+ radios approved for sale in Switzerland can receive VHF.",
+          "keywords": [
+            "radio"
+          ]
+        },
+        {
+          "id": "torch",
+          "category": "heat",
+          "name": "Torch (hand crank or battery)",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "torch",
+            "flashlight",
+            "taschenlampe"
+          ]
+        },
+        {
+          "id": "batteries",
+          "category": "power",
+          "name": "Spare batteries",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "battery",
+            "batteries",
+            "batterie"
+          ]
+        },
+        {
+          "id": "candles",
+          "category": "heat",
+          "name": "Candles, matches and/or lighter",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "candle",
+            "kerze",
+            "matches",
+            "lighter"
+          ]
+        },
+        {
+          "id": "stove",
+          "category": "food",
+          "name": "Camping or gas cooker",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "stove",
+            "cooker",
+            "gas"
+          ]
+        },
+        {
+          "id": "cash",
+          "category": "documents",
+          "name": "Some cash",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "soap",
+          "category": "hygiene",
+          "name": "Soap and toilet paper",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "soap",
+            "seife",
+            "toilet paper"
+          ]
+        },
+        {
+          "id": "disinfectant",
+          "category": "hygiene",
+          "name": "Disinfectant",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "disinfectant",
+            "sanitiser",
+            "sanitizer",
+            "desinfektion"
+          ]
+        },
+        {
+          "id": "masks",
+          "category": "hygiene",
+          "name": "Hygiene masks",
+          "qty": 50,
+          "unit": "pcs",
+          "basis": "per_person",
+          "tracksExpiry": true,
+          "note": "50 hygiene masks per person.",
+          "keywords": [
+            "mask",
+            "masks",
+            "masken"
+          ]
+        },
+        {
+          "id": "diarrhoea",
+          "category": "medical",
+          "name": "Medicine against diarrhoea",
+          "qty": 1,
+          "unit": "pack",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "diarrhoea",
+            "diarrhea",
+            "imodium",
+            "loperamide"
+          ]
+        },
+        {
+          "id": "painkillers",
+          "category": "medical",
+          "name": "Pain killers",
+          "qty": 1,
+          "unit": "pack",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "paracetamol",
+            "ibuprofen",
+            "dafalgan",
+            "aspirin"
+          ]
+        },
+        {
+          "id": "thermometer",
+          "category": "medical",
+          "name": "Thermometer",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "tweezers",
+          "category": "medical",
+          "name": "Tweezers",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "ointment",
+          "category": "medical",
+          "name": "Ointment",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "ointment",
+            "salbe",
+            "bepanthen"
+          ]
+        },
+        {
+          "id": "dressings",
+          "category": "medical",
+          "name": "Material for dressing wounds",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Adhesive bandage, gauze compresses, elastic bandages, adhesive plaster or bandage bracket, bandage scissors.",
+          "keywords": [
+            "plaster",
+            "bandage",
+            "gauze",
+            "compress",
+            "first aid"
+          ]
+        },
+        {
+          "id": "medication",
+          "category": "medical",
+          "name": "Personal medication",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Always keep a surplus of medicines that you take regularly or depend on.",
+          "keywords": [
+            "medicine",
+            "tablet"
+          ]
+        }
+      ]
     }
   },
   "changelog": [
@@ -1658,6 +1991,14 @@
         "SE"
       ],
       "message": "Sweden: list updated to match the brochure In case of crisis or war (June 2026). Added a tin opener, fire-starters and fire extinguisher, power bank, items for a toilet without water, food for children and supplies for pets."
+    },
+    {
+      "version": 5,
+      "date": "2026-12-27",
+      "codes": [
+        "CH"
+      ],
+      "message": "Switzerland added: a checklist from the Alertswiss emergency plan by the Federal Office for Civil Protection."
     }
   ]
 }
