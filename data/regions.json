@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -71,7 +71,8 @@
       "name": "United States",
       "agency": "FEMA – Ready.gov",
       "url": "https://www.ready.gov/kit",
-      "verified": false
+      "verified": true,
+      "manualCheck": "2026-12-27"
     },
     {
       "code": "SE",
@@ -889,9 +890,9 @@
       "sourceName": "Ready.gov – Build a Kit",
       "sourceUrl": "https://www.ready.gov/kit",
       "days": 3,
-      "version": 1,
-      "updatedAt": "2026-12-23",
-      "summary": "Ready.gov advises a kit that lasts several days; this list plans for three days as a minimum.",
+      "version": 2,
+      "updatedAt": "2026-12-27",
+      "summary": "Ready.gov advises having your own food, water and other supplies to last for several days; this list plans for three days as a minimum.",
       "items": [
         {
           "id": "water",
@@ -915,7 +916,7 @@
           "unit": "days' food",
           "basis": "per_person_per_day",
           "tracksExpiry": true,
-          "note": "At least a several-day supply. Count how many person-days each batch covers.",
+          "note": "At least a several-day supply. Keep canned food in a cool, dry place and replace expired items. Count how many person-days each batch covers.",
           "keywords": [
             "canned",
             "beans",
@@ -962,7 +963,8 @@
           "tracksExpiry": true,
           "keywords": [
             "prescription"
-          ]
+          ],
+          "note": "Organize and protect your prescriptions, over-the-counter drugs and vitamins."
         },
         {
           "id": "otc",
@@ -985,7 +987,7 @@
         {
           "id": "masks",
           "category": "medical",
-          "name": "Dust masks",
+          "name": "Dust mask",
           "qty": 1,
           "unit": "pcs",
           "basis": "per_person",
@@ -1020,7 +1022,7 @@
         {
           "id": "clothes",
           "category": "heat",
-          "name": "Complete change of clothing and sturdy shoes",
+          "name": "Complete change of clothing appropriate for your climate, and sturdy shoes",
           "qty": 1,
           "unit": "set",
           "basis": "per_person",
@@ -1041,7 +1043,7 @@
         {
           "id": "radio",
           "category": "power",
-          "name": "Battery-powered or hand-crank radio and NOAA Weather Radio",
+          "name": "Battery-powered or hand crank radio and a NOAA Weather Radio with tone alert",
           "qty": 1,
           "unit": "pcs",
           "basis": "per_household",
@@ -1066,7 +1068,7 @@
         {
           "id": "phone",
           "category": "power",
-          "name": "Cell phone chargers and a backup battery",
+          "name": "Cell phone with chargers and a backup battery",
           "qty": 1,
           "unit": "set",
           "basis": "per_household",
@@ -1124,7 +1126,7 @@
           "unit": "set",
           "basis": "per_household",
           "tracksExpiry": false,
-          "note": "Insurance policies, identification and bank records, saved electronically or in a waterproof container."
+          "note": "Such as copies of insurance policies, identification and bank account records, saved electronically or in a waterproof, portable container."
         },
         {
           "id": "maps",
@@ -1184,7 +1186,7 @@
         {
           "id": "baby",
           "category": "special",
-          "name": "Infant formula, bottles, diapers and wipes",
+          "name": "Infant formula, bottles, diapers, wipes and diaper rash cream",
           "qty": 1,
           "unit": "supply",
           "basis": "per_household",
@@ -1211,6 +1213,70 @@
             "cat food",
             "en:pet-food"
           ]
+        },
+        {
+          "id": "soap",
+          "category": "hygiene",
+          "name": "Soap, hand sanitizer and disinfecting wipes",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "To disinfect surfaces.",
+          "keywords": [
+            "soap",
+            "sanitizer",
+            "disinfecting wipes",
+            "lysol",
+            "clorox"
+          ]
+        },
+        {
+          "id": "eyeglasses",
+          "category": "medical",
+          "name": "Prescription eyeglasses and contact lens solution",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "If anyone in your household uses them.",
+          "keywords": [
+            "contact lens",
+            "lens solution"
+          ]
+        },
+        {
+          "id": "messkit",
+          "category": "food",
+          "name": "Mess kits, paper cups, plates, paper towels and plastic utensils",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "paper towels",
+            "paper plates",
+            "utensils"
+          ]
+        },
+        {
+          "id": "paper",
+          "category": "documents",
+          "name": "Paper and pencil",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "kids",
+          "category": "special",
+          "name": "Books, games, puzzles or other activities for children",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Only if you have children."
         }
       ]
     },
@@ -2383,6 +2449,14 @@
         "CA"
       ],
       "message": "Canada added: a checklist from the Government of Canada's emergency kit checklist."
+    },
+    {
+      "version": 7,
+      "date": "2026-12-27",
+      "codes": [
+        "US"
+      ],
+      "message": "United States: list checked against Ready.gov's Build a Kit page. Added soap, hand sanitizer and disinfecting wipes; eyeglasses and contact lens solution; mess kits; paper and pencil; and activities for children."
     }
   ]
 }
