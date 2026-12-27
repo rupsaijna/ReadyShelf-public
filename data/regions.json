@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -76,7 +76,7 @@
     {
       "code": "SE",
       "name": "Sweden",
-      "agency": "Krisinformation.se – Swedish Civil Defence and Resilience Agency",
+      "agency": "MCF – Swedish Civil Defence and Resilience Agency",
       "url": "https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/",
       "verified": false
     },
@@ -1214,22 +1214,22 @@
       ]
     },
     "SE": {
-      "sourceName": "Krisinformation.se – Home preparedness",
-      "sourceUrl": "https://www.krisinformation.se/en/hazards-and-risks/home-preparedness/",
+      "sourceName": "MCF – In case of crisis or war",
+      "sourceUrl": "https://rib.msb.se/filer/pdf/31523.pdf",
       "days": 7,
-      "version": 1,
-      "updatedAt": "2026-12-23",
-      "summary": "Swedish authorities advise being able to manage without help from society for at least one week.",
+      "version": 2,
+      "updatedAt": "2026-12-27",
+      "summary": "You contribute to Sweden's collective preparedness if you can manage on your own for at least one week.",
       "items": [
         {
           "id": "water",
           "category": "water",
-          "name": "Drinking water",
+          "name": "Bottled water or filled storage containers",
           "qty": 3,
           "unit": "L",
           "basis": "per_person_per_day",
           "tracksExpiry": true,
-          "note": "At least 3–5 litres per person per day. Store in clean bottles or cans with lids.",
+          "note": "At least three litres per person per day, mainly for drinking and cooking. Store dark and cool; check once or twice a year whether it tastes or smells unusual and change it when necessary.",
           "keywords": [
             "water",
             "vatten",
@@ -1239,12 +1239,12 @@
         {
           "id": "cans",
           "category": "water",
-          "name": "Water cans or buckets with lids",
+          "name": "Water storage containers or buckets with lids",
           "qty": 1,
           "unit": "pcs",
           "basis": "per_household",
           "tracksExpiry": false,
-          "note": "For collecting water from a distribution point.",
+          "note": "For collecting water, for example from public water tanks.",
           "keywords": [
             "dunk",
             "jerry can"
@@ -1253,37 +1253,67 @@
         {
           "id": "food",
           "category": "food",
-          "name": "Food that keeps at room temperature and is quick to prepare",
+          "name": "Food that is filling, energy-rich and keeps at room temperature",
           "qty": 1,
           "unit": "days' food",
           "basis": "per_person_per_day",
           "tracksExpiry": true,
-          "note": "For example crispbread, tinned beans, fish or meat, pasta, rice, oats, nuts, dried fruit, long-life milk. Count how many person-days each batch covers.",
+          "note": "Food that can be prepared quickly, needs very little water, or can be eaten immediately. Examples: grains, pasta, rice, crispbread, instant mashed potatoes, milk powder; potatoes, carrots, beans and lentils; tinned tomatoes, vegetables, fruit and ready-to-eat meals; dried or tinned meat and fish, cheese in a tube; cooking oil, peanut butter, nuts and seeds; jam, chocolate, honey, protein bars and dried fruit; coffee, tea, blueberry and rosehip soup, juice or milk. Count how many person-days each batch covers.",
           "keywords": [
             "crispbread",
             "knäckebröd",
             "konserv",
             "canned",
+            "tinned",
             "pasta",
             "rice",
+            "couscous",
             "oat",
+            "lentils",
+            "beans",
             "nuts",
+            "peanut butter",
+            "jam",
+            "chocolate",
+            "honey",
+            "coffee",
+            "tea",
+            "milk powder",
             "en:canned-foods",
             "en:meals",
             "en:snacks",
             "en:pastas",
-            "en:crispbreads"
+            "en:crispbreads",
+            "en:rices",
+            "en:nuts",
+            "en:spreads"
+          ]
+        },
+        {
+          "id": "baby",
+          "category": "special",
+          "name": "Food for children",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Only if you have small children. Gruel, infant formula, oatmeal and baby food.",
+          "keywords": [
+            "gruel",
+            "välling",
+            "formula",
+            "baby food",
+            "barnmat"
           ]
         },
         {
           "id": "stove",
           "category": "food",
-          "name": "Camping stove and fuel",
+          "name": "Camping stove, gas burner and fuel",
           "qty": 1,
           "unit": "set",
           "basis": "per_household",
           "tracksExpiry": false,
-          "note": "Only use fuel-burning stoves where it is safe.",
           "keywords": [
             "stove",
             "fuel",
@@ -1291,14 +1321,258 @@
           ]
         },
         {
-          "id": "pharmacy",
-          "category": "medical",
-          "name": "Home pharmacy and prescribed medicines",
+          "id": "tinopener",
+          "category": "food",
+          "name": "Tin opener",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "tin opener",
+            "can opener"
+          ]
+        },
+        {
+          "id": "warm",
+          "category": "heat",
+          "name": "Warm, all-weather outdoor clothing",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_person",
+          "tracksExpiry": false,
+          "note": "Clothes made of wool, thick socks, beanies, gloves and scarves."
+        },
+        {
+          "id": "blankets",
+          "category": "heat",
+          "name": "Blankets, sleeping mats and sleeping bags",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_person",
+          "tracksExpiry": false
+        },
+        {
+          "id": "altheat",
+          "category": "heat",
+          "name": "Alternative heat source that doesn't require electricity",
+          "qty": 1,
+          "unit": "source",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "For example a gas or paraffin heater. Open a window to let in air and switch it off before going to sleep.",
+          "keywords": [
+            "heater",
+            "paraffin"
+          ]
+        },
+        {
+          "id": "candles",
+          "category": "heat",
+          "name": "Candles, tea lights and fuel for heat sources",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "candle",
+            "tea light",
+            "värmeljus"
+          ]
+        },
+        {
+          "id": "matches",
+          "category": "heat",
+          "name": "Matches, fire-starters and a fire extinguisher",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "matches",
+            "tändstickor",
+            "lighter",
+            "fire striker"
+          ]
+        },
+        {
+          "id": "torch",
+          "category": "heat",
+          "name": "Torch or headlamp",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "torch",
+            "flashlight",
+            "ficklampa",
+            "pannlampa"
+          ]
+        },
+        {
+          "id": "radio",
+          "category": "power",
+          "name": "Radio powered by batteries, solar panels or a winding mechanism",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Sveriges Radio channel P4 is the official channel for emergency information.",
+          "keywords": [
+            "radio"
+          ]
+        },
+        {
+          "id": "batteries",
+          "category": "power",
+          "name": "Extra batteries",
           "qty": 1,
           "unit": "supply",
           "basis": "per_household",
           "tracksExpiry": true,
-          "note": "Keep extra of medicines you depend on.",
+          "keywords": [
+            "battery",
+            "batteries",
+            "batteri"
+          ]
+        },
+        {
+          "id": "powerbank",
+          "category": "power",
+          "name": "Charged power bank for your mobile phone",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "power bank"
+          ]
+        },
+        {
+          "id": "carcharger",
+          "category": "power",
+          "name": "Phone charger for a car",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "carfuel",
+          "category": "power",
+          "name": "Fuel in your car tank or a charged battery",
+          "qty": 1,
+          "unit": "tank",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "If you have a car."
+        },
+        {
+          "id": "numbers",
+          "category": "documents",
+          "name": "Important phone numbers written down on paper",
+          "qty": 1,
+          "unit": "list",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "cash",
+          "category": "documents",
+          "name": "Cash at home, in different denominations",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Around 1,000 SEK per adult. Keep other payment options too, such as debit or credit cards and digital services."
+        },
+        {
+          "id": "toilet",
+          "category": "hygiene",
+          "name": "Toilet paper",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "toilet paper",
+            "toalettpapper"
+          ]
+        },
+        {
+          "id": "hygiene",
+          "category": "hygiene",
+          "name": "Wet wipes and hand sanitiser",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "wipes",
+            "våtservetter",
+            "handsprit",
+            "sanitiser",
+            "sanitizer"
+          ]
+        },
+        {
+          "id": "personal",
+          "category": "hygiene",
+          "name": "Diapers and menstrual pads",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "If your household needs them.",
+          "keywords": [
+            "nappy",
+            "diaper",
+            "blöjor",
+            "pads"
+          ]
+        },
+        {
+          "id": "bags",
+          "category": "hygiene",
+          "name": "Plastic bags or garbage bags",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "To line the toilet bowl or a bucket if you cannot flush.",
+          "keywords": [
+            "garbage bags",
+            "soppåsar"
+          ]
+        },
+        {
+          "id": "litter",
+          "category": "hygiene",
+          "name": "Compost litter or sawdust",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "bucket",
+          "category": "hygiene",
+          "name": "Bucket with a lid",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "pharmacy",
+          "category": "medical",
+          "name": "Home pharmacy and prescription medicines",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "If you require prescription medicines or disposable products, for example if you have diabetes, keep a month's supply at home.",
           "keywords": [
             "medicine",
             "paracetamol",
@@ -1322,159 +1596,29 @@
           ]
         },
         {
-          "id": "warm",
-          "category": "heat",
-          "name": "Warm clothes, blankets, sleeping mat and sleeping bag",
+          "id": "pastime",
+          "category": "tools",
+          "name": "Games, puzzles, crosswords and books",
           "qty": 1,
           "unit": "set",
-          "basis": "per_person",
+          "basis": "per_household",
           "tracksExpiry": false
         },
         {
-          "id": "candles",
-          "category": "heat",
-          "name": "Candles or tea lights, matches or a lighter",
-          "qty": 1,
-          "unit": "supply",
-          "basis": "per_household",
-          "tracksExpiry": false,
-          "keywords": [
-            "candle",
-            "tea light",
-            "matches",
-            "tändstickor",
-            "värmeljus"
-          ]
-        },
-        {
-          "id": "altheat",
-          "category": "heat",
-          "name": "Alternative heat source",
-          "qty": 1,
-          "unit": "source",
-          "basis": "per_household",
-          "tracksExpiry": false,
-          "note": "For example a paraffin or LPG heater made for indoor use.",
-          "keywords": [
-            "heater",
-            "paraffin"
-          ]
-        },
-        {
-          "id": "torch",
-          "category": "heat",
-          "name": "Torch or headlamp",
-          "qty": 1,
-          "unit": "pcs",
-          "basis": "per_household",
-          "tracksExpiry": false,
-          "keywords": [
-            "torch",
-            "flashlight",
-            "ficklampa",
-            "pannlampa"
-          ]
-        },
-        {
-          "id": "radio",
-          "category": "power",
-          "name": "Radio powered by batteries, solar cells or a crank",
-          "qty": 1,
-          "unit": "pcs",
-          "basis": "per_household",
-          "tracksExpiry": false,
-          "note": "Sveriges Radio P4 is the emergency channel.",
-          "keywords": [
-            "radio"
-          ]
-        },
-        {
-          "id": "batteries",
-          "category": "power",
-          "name": "Spare batteries and a charged power bank",
+          "id": "pet",
+          "category": "special",
+          "name": "Dry food and water for pets, in storage containers",
           "qty": 1,
           "unit": "supply",
           "basis": "per_household",
           "tracksExpiry": true,
+          "note": "Only if you have pets. Enough for at least a week. Also keep any medicines for the animal, a cage or other way to transport it, and a handwritten note of your veterinarian's number, insurance information and ID number.",
           "keywords": [
-            "battery",
-            "batteries",
-            "batteri",
-            "power bank"
+            "pet food",
+            "dog food",
+            "cat food",
+            "en:pet-food"
           ]
-        },
-        {
-          "id": "carcharger",
-          "category": "power",
-          "name": "Car charger for your phone",
-          "qty": 1,
-          "unit": "pcs",
-          "basis": "per_household",
-          "tracksExpiry": false
-        },
-        {
-          "id": "hygiene",
-          "category": "hygiene",
-          "name": "Wet wipes and hand sanitiser",
-          "qty": 1,
-          "unit": "supply",
-          "basis": "per_household",
-          "tracksExpiry": true,
-          "keywords": [
-            "wipes",
-            "våtservetter",
-            "handsprit",
-            "sanitiser",
-            "sanitizer"
-          ]
-        },
-        {
-          "id": "toilet",
-          "category": "hygiene",
-          "name": "Toilet paper and sturdy plastic bags",
-          "qty": 1,
-          "unit": "supply",
-          "basis": "per_household",
-          "tracksExpiry": false,
-          "note": "Bags can line the toilet if the water is off.",
-          "keywords": [
-            "toilet paper",
-            "toalettpapper"
-          ]
-        },
-        {
-          "id": "personal",
-          "category": "hygiene",
-          "name": "Nappies and menstrual products",
-          "qty": 1,
-          "unit": "supply",
-          "basis": "per_household",
-          "tracksExpiry": false,
-          "note": "If your household needs them.",
-          "keywords": [
-            "nappy",
-            "blöjor",
-            "tampon",
-            "pads"
-          ]
-        },
-        {
-          "id": "cash",
-          "category": "documents",
-          "name": "Cash in small denominations",
-          "qty": 1,
-          "unit": "supply",
-          "basis": "per_household",
-          "tracksExpiry": false
-        },
-        {
-          "id": "numbers",
-          "category": "documents",
-          "name": "Important phone numbers on paper",
-          "qty": 1,
-          "unit": "list",
-          "basis": "per_household",
-          "tracksExpiry": false
         }
       ]
     }
@@ -1506,6 +1650,14 @@
         "NO"
       ],
       "message": "Norway: list updated to match DSB's current brochure. Food is now one entry for a week's supply instead of fixed pack counts; added extra fuel, firewood, pet food, nappies and sanitary products, and an overnight agreement with family or friends."
+    },
+    {
+      "version": 4,
+      "date": "2026-12-27",
+      "codes": [
+        "SE"
+      ],
+      "message": "Sweden: list updated to match the brochure In case of crisis or war (June 2026). Added a tin opener, fire-starters and fire extinguisher, power bank, items for a toilet without water, food for children and supplies for pets."
     }
   ]
 }
