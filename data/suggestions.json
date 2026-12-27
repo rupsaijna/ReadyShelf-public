@@ -75,7 +75,7 @@
     "id": "redirect:CA",
     "type": "redirect",
     "code": "CA",
-    "status": "open",
+    "status": "dismissed",
     "detectedAt": "2026-12-23T21:01:03.148Z",
     "name": "Canada",
     "currentUrl": "https://www.getprepared.gc.ca/",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -217,8 +217,9 @@
       "code": "CA",
       "name": "Canada",
       "agency": "Public Safety Canada – Get Prepared",
-      "url": "https://www.getprepared.gc.ca/",
-      "verified": false
+      "url": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/emergency-kits/get-kit.html",
+      "verified": true,
+      "manualCheck": "2026-12-27"
     },
     {
       "code": "MX",
@@ -1954,6 +1955,381 @@
           ]
         }
       ]
+    },
+    "CA": {
+      "sourceName": "Government of Canada – Emergency kit checklist",
+      "sourceUrl": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/emergency-kits/get-kit.html",
+      "days": 3,
+      "version": 1,
+      "updatedAt": "2026-12-27",
+      "summary": "The Government of Canada advises assembling the essential supplies your household needs to stay safe for at least 3 days (72 hours). A few items come from the Canadian Centre for Cyber Security's digital disruption checklist (https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist).",
+      "items": [
+        {
+          "id": "water",
+          "category": "water",
+          "name": "Water",
+          "qty": 4,
+          "unit": "L",
+          "basis": "per_person_per_day",
+          "tracksExpiry": true,
+          "note": "Four litres per person per day for drinking, cooking and hygiene.",
+          "keywords": [
+            "water",
+            "eau",
+            "en:waters",
+            "mineral water"
+          ]
+        },
+        {
+          "id": "purification",
+          "category": "water",
+          "name": "Water purification tablets or extra water",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "For longer disruptions.",
+          "keywords": [
+            "purification",
+            "aquatabs"
+          ]
+        },
+        {
+          "id": "food",
+          "category": "food",
+          "name": "Canned and packaged food that can be stored for a long time",
+          "qty": 1,
+          "unit": "days' food",
+          "basis": "per_person_per_day",
+          "tracksExpiry": true,
+          "note": "Count how many person-days each batch covers.",
+          "keywords": [
+            "canned",
+            "tinned",
+            "soup",
+            "beans",
+            "pasta",
+            "rice",
+            "granola",
+            "energy bar",
+            "en:canned-foods",
+            "en:meals",
+            "en:snacks",
+            "en:pastas"
+          ]
+        },
+        {
+          "id": "canopener",
+          "category": "food",
+          "name": "Manual can-opener",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "can opener"
+          ]
+        },
+        {
+          "id": "utensils",
+          "category": "food",
+          "name": "Basic utensils, plates and cups",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "stove",
+          "category": "food",
+          "name": "Small stove and fuel",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Never use inside buildings, tents or closed spaces.",
+          "keywords": [
+            "stove",
+            "fuel"
+          ]
+        },
+        {
+          "id": "flashlight",
+          "category": "heat",
+          "name": "Wind-up or battery-powered flashlight",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "flashlight",
+            "torch"
+          ]
+        },
+        {
+          "id": "radio",
+          "category": "power",
+          "name": "Wind-up or battery-powered radio",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "radio"
+          ]
+        },
+        {
+          "id": "batteries",
+          "category": "power",
+          "name": "Extra batteries",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "battery",
+            "batteries"
+          ]
+        },
+        {
+          "id": "charger",
+          "category": "power",
+          "name": "Phone charger and power bank",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Test backup power sources and charging options.",
+          "keywords": [
+            "power bank",
+            "charger"
+          ]
+        },
+        {
+          "id": "candles",
+          "category": "heat",
+          "name": "Candles with waterproof matches or lighter",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Stored safely.",
+          "keywords": [
+            "candle",
+            "matches",
+            "lighter"
+          ]
+        },
+        {
+          "id": "clothing",
+          "category": "heat",
+          "name": "Change of clothing and footwear, sleeping bag or warm blanket, and towel",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_person",
+          "tracksExpiry": false
+        },
+        {
+          "id": "tools",
+          "category": "tools",
+          "name": "Basic tools",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Such as a whistle, gloves, hammer, screwdriver and pocket knife.",
+          "keywords": [
+            "whistle",
+            "hammer",
+            "screwdriver",
+            "knife"
+          ]
+        },
+        {
+          "id": "tape",
+          "category": "tools",
+          "name": "Duct tape, scissors, plastic sheeting and garbage bags",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "duct tape",
+            "garbage bags"
+          ]
+        },
+        {
+          "id": "firstaid",
+          "category": "medical",
+          "name": "First aid kit",
+          "qty": 1,
+          "unit": "kit",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "first aid",
+            "bandage"
+          ]
+        },
+        {
+          "id": "masks",
+          "category": "medical",
+          "name": "N95 or surgical masks",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "mask",
+            "n95"
+          ]
+        },
+        {
+          "id": "medication",
+          "category": "medical",
+          "name": "Prescription medications, medical supplies and accessibility aids",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Such as hearing aid batteries, canes, eyeglasses, contact lens solution and device chargers.",
+          "keywords": [
+            "medication",
+            "medicine",
+            "contact lens",
+            "tablet"
+          ]
+        },
+        {
+          "id": "sanitizer",
+          "category": "hygiene",
+          "name": "Hand sanitizer",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "sanitizer",
+            "sanitiser"
+          ]
+        },
+        {
+          "id": "toiletries",
+          "category": "hygiene",
+          "name": "Toiletries and hygiene items",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Such as menstrual supplies, toilet paper or tissue, toothbrush and toothpaste, soap and wet wipes.",
+          "keywords": [
+            "toilet paper",
+            "toothpaste",
+            "soap",
+            "wipes",
+            "tampon",
+            "pads"
+          ]
+        },
+        {
+          "id": "infant",
+          "category": "special",
+          "name": "Supplies for infants",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Only if you have an infant. Such as formula, baby food, diapers and wipes.",
+          "keywords": [
+            "formula",
+            "baby food",
+            "diaper"
+          ]
+        },
+        {
+          "id": "pet",
+          "category": "special",
+          "name": "Supplies for pets and service animals",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Only if you have animals. Such as food, water and medication.",
+          "keywords": [
+            "pet food",
+            "dog food",
+            "cat food",
+            "en:pet-food"
+          ]
+        },
+        {
+          "id": "comfort",
+          "category": "special",
+          "name": "Comfort items for children",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Only if you have children. Such as books, puzzles or toys."
+        },
+        {
+          "id": "plan",
+          "category": "documents",
+          "name": "Emergency plan and important information on paper",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Emergency contacts, medical, financial and insurance details. The digital disruption checklist adds bank account information, credit card contact numbers, recent statements, and utility and service-provider contact details."
+        },
+        {
+          "id": "keys",
+          "category": "documents",
+          "name": "Extra car and house keys",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "cash",
+          "category": "documents",
+          "name": "Cash in smaller bills and coins",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Keep more than one payment option, such as debit, credit and cash."
+        },
+        {
+          "id": "maps",
+          "category": "documents",
+          "name": "Printed maps and directions",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "pen",
+          "category": "documents",
+          "name": "Pen and paper",
+          "qty": 1,
+          "unit": "set",
+          "basis": "per_household",
+          "tracksExpiry": false
+        },
+        {
+          "id": "backup",
+          "category": "documents",
+          "name": "Encrypted backup of important information on an external drive",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "Stored offline. From the digital disruption checklist."
+        }
+      ]
     }
   },
   "changelog": [
@@ -1999,6 +2375,14 @@
         "CH"
       ],
       "message": "Switzerland added: a checklist from the Alertswiss emergency plan by the Federal Office for Civil Protection."
+    },
+    {
+      "version": 6,
+      "date": "2026-12-27",
+      "codes": [
+        "CA"
+      ],
+      "message": "Canada added: a checklist from the Government of Canada's emergency kit checklist."
     }
   ]
 }
