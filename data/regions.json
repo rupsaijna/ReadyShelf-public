@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -54,8 +54,9 @@
       "code": "NO",
       "name": "Norway",
       "agency": "DSB – Norwegian Directorate for Civil Protection",
-      "url": "https://www.sikkerhverdag.no/din-beredskap/",
-      "verified": false
+      "url": "https://www.dsb.no/sikkerhverdag/egenberedskap/",
+      "verified": true,
+      "manualCheck": "2026-12-27"
     },
     {
       "code": "GB",
@@ -313,202 +314,134 @@
   ],
   "checklists": {
     "NO": {
-      "sourceName": "DSB – Råd om egenberedskap",
-      "sourceUrl": "https://www.sikkerhverdag.no/din-beredskap/",
+      "sourceName": "DSB – Advice on emergency preparedness",
+      "sourceUrl": "https://www.dsb.no/sikkerhverdag/egenberedskap/",
       "days": 7,
-      "version": 1,
-      "updatedAt": "2026-12-23",
-      "summary": "DSB advises every household to be able to manage on its own for one week.",
+      "version": 2,
+      "updatedAt": "2026-12-27",
+      "summary": "The Norwegian authorities recommend that as many people as possible be prepared to be self-sustained for one week.",
       "items": [
         {
           "id": "water",
           "category": "water",
-          "name": "Drinking water",
+          "name": "Clean drinking water in containers or bottles",
           "qty": 20,
           "unit": "L",
           "basis": "per_person",
           "tracksExpiry": true,
-          "note": "About 20 litres per person for the week (at least 3 litres a day for drinking and cooking). Clean cans or bottles.",
+          "note": "Around 20 litres per person covers the minimum for one week. Juice, soft drinks and other alcohol-free drinks can cover some of it. Clean water in clean containers, stored dark and cool, keeps for years.",
           "keywords": [
             "water",
             "vann",
             "en:waters",
-            "mineral water"
+            "mineral water",
+            "juice"
           ]
         },
         {
-          "id": "crispbread",
+          "id": "food",
           "category": "food",
-          "name": "Crispbread",
-          "qty": 2,
-          "unit": "packs",
-          "basis": "per_person",
+          "name": "Food that keeps for long periods at room temperature",
+          "qty": 1,
+          "unit": "days' food",
+          "basis": "per_person_per_day",
           "tracksExpiry": true,
+          "note": "Enough for one week for everyone in the household. Examples: crispbread, oatmeal, canned pulses and beans, canned sandwich spreads, energy bars, dried fruit, chocolate, honey, biscuits and nuts. Needing heating: pasta, rice, instant soups, flour, canned meals and freeze-dried food. Count how many person-days each batch covers.",
           "keywords": [
             "crispbread",
             "knekkebrød",
-            "knäckebröd",
-            "en:crispbreads"
-          ]
-        },
-        {
-          "id": "oatmeal",
-          "category": "food",
-          "name": "Oatmeal",
-          "qty": 1,
-          "unit": "packs",
-          "basis": "per_person",
-          "tracksExpiry": true,
-          "keywords": [
             "oat",
             "havregryn",
-            "porridge",
-            "en:rolled-oats"
-          ]
-        },
-        {
-          "id": "dinners",
-          "category": "food",
-          "name": "Tinned dinners or bags of dry food",
-          "qty": 3,
-          "unit": "tins/bags",
-          "basis": "per_person",
-          "tracksExpiry": true,
-          "note": "Food that keeps at room temperature and can be eaten without cooking if needed.",
-          "keywords": [
             "canned",
             "tinned",
             "hermetikk",
-            "stew",
-            "soup",
-            "en:canned-foods",
-            "en:meals",
-            "freeze-dried"
-          ]
-        },
-        {
-          "id": "spreads",
-          "category": "food",
-          "name": "Long-life sandwich spreads",
-          "qty": 3,
-          "unit": "tins",
-          "basis": "per_person",
-          "tracksExpiry": true,
-          "note": "For example tinned mackerel, liver paste, tube cheese, jam.",
-          "keywords": [
+            "beans",
             "mackerel",
             "makrell",
-            "spread",
             "pålegg",
-            "jam",
-            "peanut butter",
-            "paste",
-            "en:spreads",
-            "en:canned-fishes"
-          ]
-        },
-        {
-          "id": "snacks",
-          "category": "food",
-          "name": "Dried fruit, nuts, biscuits and chocolate",
-          "qty": 1,
-          "unit": "supply",
-          "basis": "per_household",
-          "tracksExpiry": true,
-          "note": "DSB says \"a few bags\" – no fixed amount.",
-          "keywords": [
-            "nuts",
+            "energy bar",
             "dried fruit",
-            "biscuit",
             "chocolate",
             "sjokolade",
+            "honey",
+            "biscuit",
             "kjeks",
+            "nuts",
+            "pasta",
+            "rice",
+            "soup",
+            "flour",
+            "freeze-dried",
+            "en:crispbreads",
+            "en:rolled-oats",
+            "en:canned-foods",
+            "en:meals",
+            "en:spreads",
+            "en:canned-fishes",
             "en:snacks",
             "en:nuts",
-            "en:chocolates"
-          ]
-        },
-        {
-          "id": "medicines",
-          "category": "medical",
-          "name": "Medicines you depend on",
-          "qty": 1,
-          "unit": "supply",
-          "basis": "per_household",
-          "tracksExpiry": true,
-          "note": "Keep extra of any medicine a household member needs.",
-          "keywords": [
-            "medicine",
-            "medisin",
-            "tablet",
-            "paracetamol",
-            "ibuprofen"
-          ]
-        },
-        {
-          "id": "firstaid",
-          "category": "medical",
-          "name": "First aid kit",
-          "qty": 1,
-          "unit": "kit",
-          "basis": "per_household",
-          "tracksExpiry": true,
-          "keywords": [
-            "first aid",
-            "førstehjelp",
-            "bandage",
-            "plaster"
-          ]
-        },
-        {
-          "id": "iodine",
-          "category": "medical",
-          "name": "Iodine tablets",
-          "qty": 1,
-          "unit": "pack",
-          "basis": "per_household",
-          "tracksExpiry": true,
-          "note": "For children, pregnant or breastfeeding women and adults under 40, for use in a nuclear incident when authorities say so.",
-          "keywords": [
-            "iodine",
-            "jod",
-            "jodix"
+            "en:chocolates",
+            "en:pastas",
+            "en:rices"
           ]
         },
         {
           "id": "stove",
-          "category": "heat",
-          "name": "Grill, camping stove or storm kitchen with fuel",
+          "category": "food",
+          "name": "Grill, solid fuel stove or camping stove",
           "qty": 1,
-          "unit": "set",
+          "unit": "pcs",
           "basis": "per_household",
           "tracksExpiry": false,
-          "note": "Only use fuel-burning cookers where it is safe to do so.",
+          "note": "Check regularly that the equipment is in good condition.",
           "keywords": [
             "stove",
+            "grill"
+          ]
+        },
+        {
+          "id": "fuel",
+          "category": "food",
+          "name": "Extra gas bottles or fuel",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
             "gas",
             "fuel"
           ]
         },
         {
-          "id": "altheat",
-          "category": "heat",
-          "name": "Heating that works without electricity",
+          "id": "pet",
+          "category": "special",
+          "name": "Food and water for pets",
           "qty": 1,
-          "unit": "source",
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Only if you have pets.",
+          "keywords": [
+            "pet food",
+            "dog food",
+            "cat food",
+            "en:pet-food"
+          ]
+        },
+        {
+          "id": "cash",
+          "category": "documents",
+          "name": "Some cash and several bank cards",
+          "qty": 1,
+          "unit": "supply",
           "basis": "per_household",
           "tracksExpiry": false,
-          "note": "Firewood, or a gas or paraffin heater made for indoor use.",
-          "keywords": [
-            "firewood",
-            "paraffin",
-            "heater"
-          ]
+          "note": "Cash preferably in varied and smaller values."
         },
         {
           "id": "warm",
           "category": "heat",
-          "name": "Warm clothes, blankets and sleeping bags",
+          "name": "Warm clothes and blankets, duvets or sleeping bags",
           "qty": 1,
           "unit": "set",
           "basis": "per_person",
@@ -531,9 +464,46 @@
           ]
         },
         {
+          "id": "firewood",
+          "category": "heat",
+          "name": "Firewood",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "If you have a wood-burning stove or fireplace.",
+          "keywords": [
+            "firewood",
+            "ved"
+          ]
+        },
+        {
+          "id": "altheat",
+          "category": "heat",
+          "name": "Gas or paraffin heater designed for use indoors",
+          "qty": 1,
+          "unit": "pcs",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "keywords": [
+            "paraffin",
+            "heater"
+          ]
+        },
+        {
+          "id": "overnight",
+          "category": "heat",
+          "name": "Agreement with family or friends for overnight accommodation",
+          "qty": 1,
+          "unit": "agreement",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "In case of a long power failure when you have no alternative heating."
+        },
+        {
           "id": "torch",
           "category": "heat",
-          "name": "Torch or headlamp (battery, crank or solar)",
+          "name": "Battery-powered, solar or wind-up torches or head lamps",
           "qty": 1,
           "unit": "pcs",
           "basis": "per_household",
@@ -548,11 +518,12 @@
         {
           "id": "radio",
           "category": "power",
-          "name": "Battery-powered DAB radio",
+          "name": "Battery-powered, solar or wind-up DAB radio",
           "qty": 1,
           "unit": "pcs",
           "basis": "per_household",
           "tracksExpiry": false,
+          "note": "NRK P1 is the emergency channel.",
           "keywords": [
             "radio"
           ]
@@ -560,7 +531,7 @@
         {
           "id": "batteries",
           "category": "power",
-          "name": "Batteries and a charged power bank",
+          "name": "Batteries and charged power banks",
           "qty": 1,
           "unit": "supply",
           "basis": "per_household",
@@ -573,9 +544,66 @@
           ]
         },
         {
+          "id": "numbers",
+          "category": "documents",
+          "name": "Paper list of important telephone numbers",
+          "qty": 1,
+          "unit": "list",
+          "basis": "per_household",
+          "tracksExpiry": false,
+          "note": "For example emergency numbers, emergency clinic, veterinary clinics, family, friends and neighbours."
+        },
+        {
+          "id": "medicines",
+          "category": "medical",
+          "name": "Medicines and medical equipment you use regularly",
+          "qty": 1,
+          "unit": "supply",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Keep at least seven days extra supply. Pick up new supplies no later than one week before they run out.",
+          "keywords": [
+            "medicine",
+            "medisin",
+            "tablet",
+            "paracetamol",
+            "ibuprofen"
+          ]
+        },
+        {
+          "id": "firstaid",
+          "category": "medical",
+          "name": "First-aid equipment",
+          "qty": 1,
+          "unit": "kit",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "keywords": [
+            "first aid",
+            "førstehjelp",
+            "bandage",
+            "plaster"
+          ]
+        },
+        {
+          "id": "iodine",
+          "category": "medical",
+          "name": "Iodine tablets",
+          "qty": 1,
+          "unit": "pack",
+          "basis": "per_household",
+          "tracksExpiry": true,
+          "note": "Applies to children and adults under 40 years of age, and anyone pregnant or breastfeeding. Must only be taken on instruction from the authorities.",
+          "keywords": [
+            "iodine",
+            "jod",
+            "jodix"
+          ]
+        },
+        {
           "id": "hygiene",
           "category": "hygiene",
-          "name": "Wet wipes and hand disinfectant",
+          "name": "Wet wipes, hand sanitiser and disposable gloves",
           "qty": 1,
           "unit": "supply",
           "basis": "per_household",
@@ -585,41 +613,40 @@
             "sanitiser",
             "sanitizer",
             "disinfect",
-            "våtservietter"
+            "våtservietter",
+            "gloves"
           ]
         },
         {
           "id": "paper",
           "category": "hygiene",
-          "name": "Toilet paper and kitchen roll",
+          "name": "Extra toilet paper and waste bags",
           "qty": 1,
           "unit": "supply",
           "basis": "per_household",
           "tracksExpiry": false,
           "keywords": [
             "toilet paper",
-            "kitchen roll",
-            "tørkerull",
-            "toalettpapir"
+            "toalettpapir",
+            "waste bags"
           ]
         },
         {
-          "id": "cash",
-          "category": "documents",
-          "name": "Some cash and more than one payment card",
+          "id": "sanitary",
+          "category": "hygiene",
+          "name": "Nappies, sanitary towels and tampons",
           "qty": 1,
           "unit": "supply",
           "basis": "per_household",
-          "tracksExpiry": false
-        },
-        {
-          "id": "numbers",
-          "category": "documents",
-          "name": "Important phone numbers on paper",
-          "qty": 1,
-          "unit": "list",
-          "basis": "per_household",
-          "tracksExpiry": false
+          "tracksExpiry": false,
+          "note": "If anyone in the household uses them.",
+          "keywords": [
+            "nappy",
+            "nappies",
+            "bleier",
+            "sanitary",
+            "tampon"
+          ]
         }
       ]
     },
@@ -1471,6 +1498,14 @@
         "GB"
       ],
       "message": "United Kingdom: list updated to the Government's new Be Ready checklist. Added blankets and warm clothing, cash, document copies and important phone numbers; the tin opener is no longer on the official list."
+    },
+    {
+      "version": 3,
+      "date": "2026-12-27",
+      "codes": [
+        "NO"
+      ],
+      "message": "Norway: list updated to match DSB's current brochure. Food is now one entry for a week's supply instead of fixed pack counts; added extra fuel, firewood, pet food, nappies and sanitary products, and an overnight agreement with family or friends."
     }
   ]
 }
