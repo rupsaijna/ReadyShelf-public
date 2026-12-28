@@ -24,6 +24,18 @@
     "detail": "The link now redirects. Consider pointing straight at the new address."
   },
   {
+    "id": "redirect:CA",
+    "type": "redirect",
+    "code": "CA",
+    "status": "dismissed",
+    "detectedAt": "2026-12-23T21:01:03.148Z",
+    "name": "Canada",
+    "currentUrl": "https://www.getprepared.gc.ca/",
+    "suggestedUrl": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared.html",
+    "fingerprint": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared.html",
+    "detail": "The link now redirects. Consider pointing straight at the new address."
+  },
+  {
     "id": "redirect:SE",
     "type": "redirect",
     "code": "SE",
@@ -36,6 +48,17 @@
     "detail": "The link now redirects. Consider pointing straight at the new address."
   },
   {
+    "id": "unreachable:LT",
+    "type": "unreachable",
+    "code": "LT",
+    "status": "open",
+    "detectedAt": "2026-12-28T14:11:32.362Z",
+    "name": "Lithuania",
+    "currentUrl": "https://www.lt72.lt/",
+    "fingerprint": "HTTP 403",
+    "detail": "The link failed 2 checks in a row (HTTP 403). Some sites block automated checks, so open it yourself before changing anything."
+  },
+  {
     "id": "redirect:LU",
     "type": "redirect",
     "code": "LU",
@@ -46,6 +69,17 @@
     "suggestedUrl": "https://infocrise.public.lu/fr.html",
     "fingerprint": "https://infocrise.public.lu/fr.html",
     "detail": "The link now redirects. Consider pointing straight at the new address."
+  },
+  {
+    "id": "unreachable:FR",
+    "type": "unreachable",
+    "code": "FR",
+    "status": "open",
+    "detectedAt": "2026-12-28T14:11:32.362Z",
+    "name": "France",
+    "currentUrl": "https://www.gouvernement.fr/risques",
+    "fingerprint": "HTTP 403",
+    "detail": "The link failed 2 checks in a row (HTTP 403). Some sites block automated checks, so open it yourself before changing anything."
   },
   {
     "id": "redirect:IE",
@@ -72,15 +106,80 @@
     "detail": "The link now redirects. Consider pointing straight at the new address."
   },
   {
-    "id": "redirect:CA",
-    "type": "redirect",
-    "code": "CA",
-    "status": "dismissed",
-    "detectedAt": "2026-12-23T21:01:03.148Z",
-    "name": "Canada",
-    "currentUrl": "https://www.getprepared.gc.ca/",
-    "suggestedUrl": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared.html",
-    "fingerprint": "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared.html",
-    "detail": "The link now redirects. Consider pointing straight at the new address."
+    "id": "unreachable:UA",
+    "type": "unreachable",
+    "code": "UA",
+    "status": "open",
+    "detectedAt": "2026-12-28T14:11:32.362Z",
+    "name": "Ukraine",
+    "currentUrl": "https://dsns.gov.ua/",
+    "fingerprint": "HTTP 403",
+    "detail": "The link failed 2 checks in a row (HTTP 403). Some sites block automated checks, so open it yourself before changing anything."
+  },
+  {
+    "id": "unreachable:TR",
+    "type": "unreachable",
+    "code": "TR",
+    "status": "open",
+    "detectedAt": "2026-12-28T14:11:32.362Z",
+    "name": "Türkiye",
+    "currentUrl": "https://www.afad.gov.tr/",
+    "fingerprint": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+    "detail": "The link failed 2 checks in a row (UNABLE_TO_VERIFY_LEAF_SIGNATURE). Some sites block automated checks, so open it yourself before changing anything."
+  },
+  {
+    "id": "unreachable:IL",
+    "type": "unreachable",
+    "code": "IL",
+    "status": "open",
+    "detectedAt": "2026-12-28T14:11:32.362Z",
+    "name": "Israel",
+    "currentUrl": "https://www.oref.org.il/eng",
+    "fingerprint": "HTTP 403",
+    "detail": "The link failed 2 checks in a row (HTTP 403). Some sites block automated checks, so open it yourself before changing anything."
+  },
+  {
+    "id": "unreachable:NZ",
+    "type": "unreachable",
+    "code": "NZ",
+    "status": "open",
+    "detectedAt": "2026-12-28T14:11:32.362Z",
+    "name": "New Zealand",
+    "currentUrl": "https://getready.govt.nz/",
+    "fingerprint": "HTTP 403",
+    "detail": "The link failed 2 checks in a row (HTTP 403). Some sites block automated checks, so open it yourself before changing anything."
+  },
+  {
+    "id": "unreachable:IN",
+    "type": "unreachable",
+    "code": "IN",
+    "status": "open",
+    "detectedAt": "2026-12-28T14:11:32.362Z",
+    "name": "India",
+    "currentUrl": "https://ndma.gov.in/",
+    "fingerprint": "UND_ERR_CONNECT_TIMEOUT",
+    "detail": "The link failed 2 checks in a row (UND_ERR_CONNECT_TIMEOUT). Some sites block automated checks, so open it yourself before changing anything."
+  },
+  {
+    "id": "unreachable:ID",
+    "type": "unreachable",
+    "code": "ID",
+    "status": "open",
+    "detectedAt": "2026-12-28T14:11:32.362Z",
+    "name": "Indonesia",
+    "currentUrl": "https://bnpb.go.id/",
+    "fingerprint": "HTTP 403",
+    "detail": "The link failed 2 checks in a row (HTTP 403). Some sites block automated checks, so open it yourself before changing anything."
+  },
+  {
+    "id": "unreachable:PH",
+    "type": "unreachable",
+    "code": "PH",
+    "status": "open",
+    "detectedAt": "2026-12-28T14:11:32.362Z",
+    "name": "Philippines",
+    "currentUrl": "https://ndrrmc.gov.ph/",
+    "fingerprint": "HTTP 403",
+    "detail": "The link failed 2 checks in a row (HTTP 403). Some sites block automated checks, so open it yourself before changing anything."
   }
 ]
